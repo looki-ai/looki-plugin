@@ -27,7 +27,6 @@
     ],
     "websiteURL": "https://looki.ai",
     "defaultPrompt": [
-      "Review the moments I captured today.",
       "Find my Looki memories about a recent experience.",
       "Check the latest event detected by my Looki device."
     ],
